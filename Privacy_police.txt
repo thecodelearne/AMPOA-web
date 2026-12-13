@@ -1,0 +1,46 @@
+# Privacy Policy for AMPOA
+
+**Last Updated:** December 13, 2026
+
+## 1. Overview
+AMPOA ("Autonomous Multi-Modal Operating Agent," "we," "our," or "the Application") is a local desktop productivity assistant designed to help users manage tasks, email triage, drafting, and scheduling directly on their personal computer. 
+
+Your privacy is fundamental to AMPOA's architecture. AMPOA operates as a **client-side local application**—we do not operate backend servers that collect, store, or transmit your personal emails, credentials, or usage logs.
+
+---
+
+## 2. Information We Access
+When you choose to connect your Google Account to AMPOA via Google OAuth 2.0, the Application requests permission to access the following scope:
+* **Gmail (`https://www.googleapis.com/auth/gmail.modify`):** Used strictly to read, search, organize, draft, and send emails on your behalf when triggered by your explicit voice or text commands inside the desktop application.
+
+---
+
+## 3. How Your Data Is Processed and Stored
+* **100% Local Processing:** All email retrieval, triage, and draft generation occur locally on your Windows device. 
+* **Local Token Storage:** Your OAuth 2.0 access and refresh tokens (`token.json`) are stored exclusively in your local application directory (`%APPDATA%\AMPOA` or your local installation folder) so you remain signed in across sessions.
+* **Zero External Developer Storage:** Neither the developer of AMPOA nor any third-party analytics service has access to your Gmail messages, contacts, or OAuth tokens.
+* **AI Model Processing:** When you ask AMPOA to summarize or draft an email using your configured Gemini API key, only the specific prompt text required to fulfill your active request is sent directly from your machine to the Google Gemini API under your own API credentials.
+
+---
+
+## 4. Google API Services User Data Policy (Limited Use Disclosure)
+AMPOA's use and transfer to any other app of information received from Google APIs will adhere to the [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), including the **Limited Use requirements**:
+1. AMPOA only uses Gmail data to provide and improve user-facing email and productivity features initiated by you inside the desktop interface.
+2. AMPOA does **not** transfer, sell, or share your Google user data with third parties, data brokers, or advertising platforms.
+3. AMPOA does **not** use Gmail data for serving advertisements or training generalized machine learning models.
+4. No human (including the developer) reads your email data, as all operations run locally on your machine.
+
+---
+
+## 5. Data Retention and Revoking Access
+You maintain complete control over your data at all times:
+* **In-App Disconnect:** You can click **"Disconnect / Log Out"** inside AMPOA's *Settings & Integrations* menu at any time to delete your local session token (`token.json`) from your computer.
+* **Google Account Revocation:** You can revoke AMPOA's access to your Google Account at any time through your [Google Account Security Permissions page](https://myaccount.google.com/permissions).
+* **Uninstalling the Application:** Uninstalling AMPOA removes the application files and local configuration directory from your machine.
+
+---
+
+## 6. Contact Information
+If you have any questions about this Privacy Policy or AMPOA's data handling practices, please contact:
+* **Developer:** Rohan Soni
+* **Email:** familysoni959@gmail.com
